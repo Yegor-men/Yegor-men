@@ -1,5 +1,9 @@
 ## About me
-I'm interested in AI, with a focus on Spiking Neural Networks (SNNs) and realtime learning. I don't think there's anything inherently special in human intelligence, and hence I think it can be computationally recreated. Since online learning occurs in biological systems through spiking mechanisms, I see SNNs as a promising direction toward achieving similar capabilities in artificial systems.
+My interests span rather different areas of computer science, though the common thread is an appreciation for conceptually simple and elegant architectures. I find it far more impressive when a system achieves a great deal with very little than when it achieves the same through complexity.
+
+One of my longstanding interests is AI, particularly Spiking Neural Networks (SNNs) and real-time learning. I don't think there's anything inherently special about human intelligence that prevents it from being computationally recreated. Since continuous learning occurs in biological systems through spiking mechanisms, I see SNNs as a promising direction towards achieving similar capabilities in artificial systems.
+
+Beyond AI, my projects are largely driven by curiosity. I tend to get more excited about the underlying idea behind a system than its particular domain, especially when a seemingly complicated problem lends itself to a remarkably simple solution.
 
 ### Prized works:
 - [traceTorch](https://github.com/Yegor-men/tracetorch): A strict, ergonomic, and powerful library for developing SNNs and RNNs in PyTorch. 
