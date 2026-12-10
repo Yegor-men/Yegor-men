@@ -3,6 +3,7 @@ I'm interested in AI, with a focus on Spiking Neural Networks (SNNs) and realtim
 
 ### Prized works:
 - [traceTorch](https://github.com/Yegor-men/tracetorch): A strict, ergonomic, and powerful library for developing SNNs and RNNs in PyTorch. 
+- [RIPPLE](https://github.com/Yegor-men/RIPPLE): Resolution Invariant Pixel Processing through Latent Exchange.
 - [Glyph Foundry](https://github.com/Yegor-men/glyph-foundry): A browser-based procedural generator for pixel-art glyphs.
 
 ### Contact
